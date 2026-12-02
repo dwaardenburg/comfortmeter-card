@@ -24,8 +24,13 @@ a custom repository:
 
 Or by hand: download `comfortmeter-card.js` from the
 [latest release](https://github.com/dwaardenburg/comfortmeter-card/releases), copy it to
-`/config/www/`, and add `/local/comfortmeter-card.js` as a JavaScript module under
-**Settings → Dashboards → Resources**.
+`/config/www/`, and add `/local/comfortmeter-card.js?v=0.1.0`, with the version you
+downloaded, as a JavaScript module under **Settings → Dashboards → Resources**. After
+copying a newer file, change the version in the resource too, or browsers keep showing the
+old card.
+
+Moving from a by-hand install to the Marketplace? Delete the by-hand resource first, so
+the card isn't loaded twice.
 
 ## Use
 
