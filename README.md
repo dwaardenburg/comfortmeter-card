@@ -5,6 +5,10 @@ temperature and humidity the way a classic comfortmeter does: two needles that c
 the room is comfortable when they cross inside the comfort zone. It borrows its look from
 Home Assistant's own thermostat card, so it sits naturally next to it on a dashboard.
 
+<!-- An absolute link, so the Marketplace's own README view shows the image too. -->
+
+![The card in Home Assistant's light theme with a comfortable room, and in the dark theme with a room that is too warm and humid](https://raw.githubusercontent.com/dwaardenburg/comfortmeter-card/main/documents/images/comfortmeter-card.png)
+
 > **In development.** Versions stay below 1.0 while the design settles, and any 0.x
 > release may change the card's options.
 

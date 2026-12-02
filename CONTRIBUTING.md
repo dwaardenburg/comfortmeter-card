@@ -46,4 +46,4 @@ resource; changing the query string makes the browser fetch the new file.
 For the maintainer: set the version in `package.json`, rename **Unreleased** in
 `CHANGELOG.md` to that version, push, then run the **Release** workflow with the same
 version. It checks all three agree, builds, and publishes the GitHub Release that HACS
-installs from.
+installs from. Then run the **Validate** workflow by hand: a release does not start it.

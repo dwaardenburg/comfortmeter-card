@@ -4,7 +4,7 @@ Written for people who use the card. Each release's section becomes its GitHub R
 notes. While the version is below 1.0, any release may change the card's options; such
 changes are listed under **Breaking changes**.
 
-## [Unreleased]
+## 0.1.0
 
 ### New
 

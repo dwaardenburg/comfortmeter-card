@@ -56,7 +56,7 @@ CI runs the same on every push and pull request, plus HACS validation and `pnpm 
 
 Releases are hand-started. Set `package.json`'s version, move the **Unreleased** notes in
 `CHANGELOG.md` under that version, commit, then run the **Release** workflow with the
-version. Releasing is Daan's call: propose it, never start it unasked. A 0.x minor may
+version, and after it the **Validate** workflow, which a release does not start. Releasing is Daan's call: propose it, never start it unasked. A 0.x minor may
 break options; a breaking change is listed under **Breaking changes** in the changelog.
 
 ## Conventions

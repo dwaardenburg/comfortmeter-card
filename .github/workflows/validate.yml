@@ -1,11 +1,17 @@
 name: "Validate"
 
-# HACS only accepts a card repo that has a release (or a built file committed to dist/,
-# which this repo does not do), so validation runs on every published release and by hand.
-# Add a weekly schedule once 0.1.0 is out.
+# The HACS check runs on the triggers HACS's own docs give, and a passing run without
+# ignored checks is linked when submitting to the default list. It fails on "no release"
+# until the first release is out. A release published by the Release workflow does not
+# start this workflow (GitHub does not chain runs started with its own token), so run it
+# by hand after a release.
 on:
-  release:
-    types: [published]
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  schedule:
+    - cron: "0 5 * * *"
   workflow_dispatch:
 
 permissions:
